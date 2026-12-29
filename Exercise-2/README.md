@@ -1,1 +1,5 @@
 
+## Live Website
+
+- [Exercise 2 - HTML Table](https://24bce7588.github.io/Web-Technologies/Exercise-2/table.html)
+- [Exercise 2 - Registration Form](https://24bce7588.github.io/Web-Technologies/Exercise-2/registration.html)
