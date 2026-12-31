@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Registration Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+  <div class="form-wrapper">
+    <div class="form-card">
+      <h2>Responsive Registration<br>Form</h2>
+
+      <form action="/register" method="post">
+        <div class="input-box">
+          <i class="fa fa-envelope" aria-hidden="true"></i>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="input-box">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" name="password" placeholder="Password" required>
+        </div>
+
+        <div class="input-box">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" name="retype_password" placeholder="Re-type Password" required>
+        </div>
+
+        <div class="name-row">
+          <div class="input-box">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <input type="text" name="first_name" placeholder="First Name" required>
+          </div>
+
+          <div class="input-box">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <input type="text" name="last_name" placeholder="Last Name" required>
+          </div>
+        </div>
+
+        <div class="gender-row">
+          <label>
+            <input type="radio" name="gender" value="male">
+            Male
+          </label>
+          <label>
+            <input type="radio" name="gender" value="female">
+            Female
+          </label>
+        </div>
+
+        <div class="country-row">
+          <select class="country-select" name="country" required>
+            <option value="" disabled selected hidden>Select a country</option>
+            <option value="india">India</option>
+            <option value="usa">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="canada">Canada</option>
+            <option value="australia">Australia</option>
+          </select>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" name="terms" required>
+          I agree with terms and conditions
+        </label>
+
+        <label class="checkbox-row">
+          <input type="checkbox" name="newsletter">
+          I want to receive the newsletter
+        </label>
+
+        <button type="submit" class="submit-btn">Register</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
