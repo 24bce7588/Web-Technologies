@@ -1,56 +1,78 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Responsive Registration Form</title>
-  <link rel="stylesheet" href="registration.css" />
+  <link rel="stylesheet" href="registration.css">
 </head>
+
 <body>
+
   <div class="form-container">
+
     <h1>Responsive Registration Form</h1>
 
     <form action="#" method="post">
-      <div class="field-row">
-        <label for="email">Email:</label>
-        <input id="email" name="email" type="email" placeholder="Email" required />
+
+      <div class="input-box">
+        <label for="email" class="sr-only">Email</label>
+        <span class="icon">✉</span>
+        <input type="email" id="email" name="email"
+               placeholder="Email" required>
       </div>
 
-      <div class="field-row">
-        <label for="password">Password:</label>
-        <input id="password" name="password" type="password" placeholder="Password" required />
+      <div class="input-box">
+        <label for="password" class="sr-only">Password</label>
+        <span class="icon">🔒</span>
+        <input type="password" id="password" name="password"
+               placeholder="Password" required>
       </div>
 
-      <div class="field-row">
-        <label for="retype-password">Re-type Password:</label>
-        <input
-          id="retype-password"
-          name="retype_password"
-          type="password"
-          placeholder="Re-type Password"
-          required
-        />
+      <div class="input-box">
+        <label for="retype-password" class="sr-only">Re-type Password</label>
+        <span class="icon">🔒</span>
+        <input type="password" id="retype-password"
+               name="retype_password"
+               placeholder="Re-type Password" required>
       </div>
 
       <div class="name-grid">
-        <div class="field-row">
-          <label for="first-name">First Name:</label>
-          <input id="first-name" name="first_name" type="text" placeholder="First Name" required />
+
+        <div class="input-box">
+          <label for="first-name" class="sr-only">First Name</label>
+          <span class="icon">♟</span>
+          <input type="text" id="first-name" name="first_name"
+                 placeholder="First Name" required>
         </div>
 
-        <div class="field-row">
-          <label for="last-name">Last Name:</label>
-          <input id="last-name" name="last_name" type="text" placeholder="Last Name" required />
+        <div class="input-box">
+          <label for="last-name" class="sr-only">Last Name</label>
+          <span class="icon">♟</span>
+          <input type="text" id="last-name" name="last_name"
+                 placeholder="Last Name" required>
         </div>
+
       </div>
 
-      <div class="inline-options" role="radiogroup" aria-label="Gender">
-        <label><input type="radio" name="gender" value="male" required /> Male</label>
-        <label><input type="radio" name="gender" value="female" /> Female</label>
+      <div class="gender-options">
+
+        <label>
+          <input type="radio" name="gender" value="male" required>
+          Male
+        </label>
+
+        <label>
+          <input type="radio" name="gender" value="female">
+          Female
+        </label>
+
       </div>
 
-      <div class="field-row">
-        <label for="country">Country:</label>
+      <div class="country-box">
+        <label for="country" class="sr-only">Country</label>
+
         <select id="country" name="country" required>
           <option value="" selected disabled>Select a country</option>
           <option value="india">India</option>
@@ -62,19 +84,24 @@
       </div>
 
       <div class="checkbox-stack">
+
         <label>
-          <input type="checkbox" name="terms" required />
+          <input type="checkbox" name="terms" required>
           I agree with terms and conditions
         </label>
+
         <label>
-          <input type="checkbox" name="newsletter" />
+          <input type="checkbox" name="newsletter">
           I want to receive the newsletter
         </label>
+
       </div>
 
       <button type="submit">Register</button>
+
     </form>
+
   </div>
+
 </body>
 </html>
-
