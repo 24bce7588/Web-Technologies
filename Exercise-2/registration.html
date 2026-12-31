@@ -5,102 +5,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Responsive Registration Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="registration.css">
 </head>
-
 <body>
 
-  <div class="form-container">
+  <div class="form-wrapper">
+    <div class="form-card">
+      <h2>Responsive Registration<br>Form</h2>
 
-    <h1>Responsive Registration Form</h1>
-
-    <form action="#" method="post">
-
-      <div class="input-box">
-        <label for="email" class="sr-only">Email</label>
-        <span class="icon">✉</span>
-        <input type="email" id="email" name="email"
-               placeholder="Email" required>
-      </div>
-
-      <div class="input-box">
-        <label for="password" class="sr-only">Password</label>
-        <span class="icon">🔒</span>
-        <input type="password" id="password" name="password"
-               placeholder="Password" required>
-      </div>
-
-      <div class="input-box">
-        <label for="retype-password" class="sr-only">Re-type Password</label>
-        <span class="icon">🔒</span>
-        <input type="password" id="retype-password"
-               name="retype_password"
-               placeholder="Re-type Password" required>
-      </div>
-
-      <div class="name-grid">
-
+      <form action="/register" method="post">
         <div class="input-box">
-          <label for="first-name" class="sr-only">First Name</label>
-          <span class="icon">♟</span>
-          <input type="text" id="first-name" name="first_name"
-                 placeholder="First Name" required>
+          <i class="fa fa-envelope" aria-hidden="true"></i>
+          <input type="email" name="email" placeholder="Email" required>
         </div>
 
         <div class="input-box">
-          <label for="last-name" class="sr-only">Last Name</label>
-          <span class="icon">♟</span>
-          <input type="text" id="last-name" name="last_name"
-                 placeholder="Last Name" required>
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" name="password" placeholder="Password" required>
         </div>
 
-      </div>
+        <div class="input-box">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" name="retype_password" placeholder="Re-type Password" required>
+        </div>
 
-      <div class="gender-options">
+        <div class="name-row">
+          <div class="input-box">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <input type="text" name="first_name" placeholder="First Name" required>
+          </div>
 
-        <label>
-          <input type="radio" name="gender" value="male" required>
-          Male
-        </label>
+          <div class="input-box">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <input type="text" name="last_name" placeholder="Last Name" required>
+          </div>
+        </div>
 
-        <label>
-          <input type="radio" name="gender" value="female">
-          Female
-        </label>
+        <div class="gender-row">
+          <label>
+            <input type="radio" name="gender" value="male">
+            Male
+          </label>
+          <label>
+            <input type="radio" name="gender" value="female">
+            Female
+          </label>
+        </div>
 
-      </div>
+        <div class="country-row">
+          <select class="country-select" name="country" required>
+            <option value="" disabled selected hidden>Select a country</option>
+            <option value="india">India</option>
+            <option value="usa">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="canada">Canada</option>
+            <option value="australia">Australia</option>
+          </select>
+        </div>
 
-      <div class="country-box">
-        <label for="country" class="sr-only">Country</label>
-
-        <select id="country" name="country" required>
-          <option value="" selected disabled>Select a country</option>
-          <option value="india">India</option>
-          <option value="united-states">United States</option>
-          <option value="united-kingdom">United Kingdom</option>
-          <option value="canada">Canada</option>
-          <option value="australia">Australia</option>
-        </select>
-      </div>
-
-      <div class="checkbox-stack">
-
-        <label>
+        <label class="checkbox-row">
           <input type="checkbox" name="terms" required>
           I agree with terms and conditions
         </label>
 
-        <label>
+        <label class="checkbox-row">
           <input type="checkbox" name="newsletter">
           I want to receive the newsletter
         </label>
 
-      </div>
-
-      <button type="submit">Register</button>
-
-    </form>
-
+        <button type="submit" class="submit-btn">Register</button>
+      </form>
+    </div>
   </div>
 
 </body>
