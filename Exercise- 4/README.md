@@ -1,7 +1,9 @@
 # Exercise 4 – JavaScript Alert
-1. Display “Welcome to VIT-AP” using java script alert.
-[Click here to view Exercise 4](https://24bce7588.github.io/Web-Technologies/Exercise-%204/index.html)
 
+### 1. Display “Welcome to VIT-AP” using JavaScript alert (Internal JavaScript)
 
-2.Use an external java script file to display the above
-[View External JavaScript](https://24bce7588.github.io/Web-Technologies/Exercise-%204/index.html)
+[Click here to view Internal JavaScript](https://24bce7588.github.io/Web-Technologies/Exercise-%204/html1.html)
+
+### 2. Use an external JavaScript file to display the above
+
+[Click here to view External JavaScript](https://24bce7588.github.io/Web-Technologies/Exercise-%204/index.html)
