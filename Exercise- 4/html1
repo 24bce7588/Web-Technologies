@@ -1,0 +1,14 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal JavaScript Alert</title>
+</head>
+<body>
+    <h1>Internal JavaScript Alert Example</h1>
+
+    <script>
+        alert("Welcome to VIT-AP");
+    </script>
+</body>
+</html>
